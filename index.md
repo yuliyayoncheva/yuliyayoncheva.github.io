@@ -10,7 +10,7 @@ The gamut of instruments spans neuroimaging, randomized trials, and AI systems t
 **Principal Investigator** 
 
 [Communication Compass: AI-Enhanced Feedback System](https://macyfoundation.org/grants/artificial-intelligence-in-medical-education/), Josiah Macy Jr. Foundation, 1 of 3 nationally selected (2025-2027) <br>
-[The Empathy Project Stories Research](https://www.empathyproject.com/denise), 12-month follow-up (2024-now) Presented at Gold Humanism Summit <br>
+The Empathy Project Stories Research, 12-month follow-up (2024-now) <br>
 [AI in Workforce Education](https://med.nyu.edu/faculty/yuliya-n-yoncheva), NYU PrMEIR (2024-2025) <br>
 
 **Community** 
