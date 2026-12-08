@@ -4,7 +4,7 @@ Research Assistant Professor, [NYU Grossman School of Medicine](https://med.nyu.
 Institute for Innovations in Medical Education · Center for Empathy in Medicine 
 
 
-My career is centered on one problem: how to tell whether someone's thinking and skill have genuinely changed. 
+My career centers on how to tell whether someone's thinking and skill have genuinely changed. 
 The gamut of instruments spans neuroimaging, randomized trials, and AI systems that assess performance and deliver feedback. 
 
 **Principal Investigator** 
